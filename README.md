@@ -2,7 +2,7 @@
 
 # ~/javad
 
-```console
+```bash
 $ whoami
 
 Javad
@@ -57,8 +57,8 @@ skills
 │
 ├── languages
 │   ├── Python ⭐
-│   ├── SQL
-│   └── JavaScript
+│   └── SQL
+│   
 │
 ├── backend
 │   ├── Django
@@ -96,26 +96,6 @@ skills
 ✓ Backend Experiments
 
 ✓ Open Source (soon...)
-```
-
----
-
-## `cat roadmap.md`
-
-```text
-Computer Engineering
-        │
-        ▼
-Backend Development
-        │
-        ▼
-Data Engineering
-        │
-        ▼
-Distributed Systems
-        │
-        ▼
-Software Engineering
 ```
 
 ---
