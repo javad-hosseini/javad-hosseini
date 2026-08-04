@@ -2,7 +2,7 @@
 
 # ~/javad
 
-```bash
+```console
 $ whoami
 
 Javad
