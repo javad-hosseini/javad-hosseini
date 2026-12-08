@@ -1,192 +1,155 @@
-&#x20;\<div align="center">
+<div align="center">
 
 # `~/javad`
 
-**Backend-focused Software Engineer**
+**Backend & Systems-Focused Software Engineer**
 
-Computer Engineering Student · Python Ecosystem
+Computer Engineering · Python Ecosystem · Linux Enthusiast
 
-Building backend systems, working with data, and exploring how software works under the hood.
+Building reliable backend services, exploring systems under the hood, and running Linux as a daily craft.
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&pause=2500&color=AAAAAA&center=true&vCenter=true&width=540&lines=building+backend+systems;working+with+data-intensive+applications;exploring+database+internals;learning+how+systems+scale](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=14\&pause=2500\&color=AAAAAA\&center=true\&vCenter=true\&width=540\&lines=building+backend+systems;working+with+data-intensive+applications;exploring+database+internals;learning+how+systems+scale)" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&pause=2200&color=8B949E&center=true&vCenter=true&width=580&lines=building+backend+systems+%26+APIs+in+python;linux+enthusiast+%28RHEL+%2F+Wayland+workflow%29;containers%2C+k3s+%26+self-hosted+infrastructure;PKI%2C+mTLS+%26+how+systems+work+under+the+hood" />
 
-\</div>
+</div>
 
 ---
 
-## `whoami`
+## `$ whoami`
 
 ```bash
-$ whoami
-Javad Hosseini
+javad@linux:~$ cat /etc/profile.d/javad.conf
 
-$ cat about.json
-```
+NAME="Javad Hosseini"
+ROLE="Backend & Systems-Focused Software Engineer"
+LOCATION="Iran"
+EDUCATION="Computer Engineering"
 
-```json
-{
-  "name": "Javad Hosseini",
-  "location": "Iran",
-  "education": "Computer Engineering",
-  "primary_focus": "Backend Engineering",
-  "interests": [
-    "Backend Systems",
-    "Data Engineering",
-    "Database Systems",
-    "Distributed Systems",
-    "Software Architecture"
-  ],
-  "currently_exploring": [
-    "Django & API Engineering",
-    "Database Internals",
-    "Performance Testing",
-    "Containerization & Infrastructure"
-  ]
-}
+# Daily Driver
+OS="AlmaLinux / RHEL-based Linux"
+WM="Wayland Tiling (niri)"
+SHELL="zsh + kitty"
+
+# Core Focus
+FOCUS=(
+  "Backend Architecture & APIs"
+  "Linux & Self-Hosted Infrastructure"
+  "Data Systems & Databases"
+  "PKI, TLS & System Security"
+)
 ```
 
 ---
 
-## `tree ~/toolkit`
+## `$ tree ~/toolkit`
 
 ```text
-toolkit
+~/toolkit
 │
 ├── languages
-│   ├── Python
+│   ├── Python (primary)
+│   ├── TypeScript / JavaScript
 │   ├── SQL
-│   ├── JavaScript
-│   └── TypeScript
+│   └── Bash / Zsh
 │
-├── backend
-│   ├── Django
-│   ├── Django REST Framework
-│   ├── FastAPI
+├── backend & apis
+│   ├── FastAPI · Pydantic · httpx · uv
+│   ├── Django · Django REST Framework
 │   ├── SQLAlchemy
-│   ├── RESTful API Design
-│   └── Testing
-│       ├── Pytest
-│       └── Playwright
+│   └── Testing (Pytest · Playwright)
+│
+├── linux & infrastructure
+│   ├── AlmaLinux · Fedora (RHEL family)
+│   ├── Podman · Docker · Kubernetes (k3s)
+│   ├── Nginx · Caddy · Reverse Proxying
+│   ├── OpenSSL · PKI · mTLS · SSH Hardening
+│   └── Self-Hosting & Home Lab
 │
 ├── databases & data
-│   ├── PostgreSQL
-│   ├── Redis
-│   ├── SQLite
-│   ├── ClickHouse
-│   └── Elasticsearch
+│   ├── PostgreSQL · Redis · SQLite
+│   ├── ClickHouse · Elasticsearch
+│   └── Data Pipelines & Analytics
 │
-├── frontend
-│   ├── React
-│   ├── TypeScript
-│   └── Tailwind CSS
-│
-└── infrastructure
-    ├── Linux (Fedora / RHEL-based)
-    ├── Docker & Docker Compose
-    ├── Git
-    └── Bash
+└── frontend
+    ├── React · Vite · TypeScript
+    └── Tailwind CSS · shadcn/ui
 ```
 
 ---
 
-## `ps aux | grep projects`
+## `$ ps aux | grep projects`
 
-### Selected Work
-
-**Telecom Data Analytics**
-
-Working with network event data, analytical databases, and data processing workflows.
-
-[→ javad-hosseini/telecom_data_analytics](https://github.com/javad-hosseini/telecom_data_analytics)
-
-**Backend & API Development**
-
-Building backend applications, RESTful APIs, and database-driven systems using Python and modern backend technologies.
-
-**Infrastructure & Systems**
-
-Exploring Linux environments, containerization, networking, and software deployment.
+* **Telecom Data Analytics** — Working with network event data, analytical databases, and processing pipelines.
+  → [javad-hosseini/telecom_data_analytics](https://github.com/javad-hosseini/telecom_data_analytics)
+* **Backend & API Engineering** — Designing clean RESTful APIs, distributed client agents, and database-backed services in Python (`FastAPI` & `Django`).
+* **Linux Infrastructure & Security Lab** — Managing RHEL-based servers, containerized workloads (`Podman` / `k3s`), reverse proxies, internal Certificate Authorities, and mTLS workflows.
+* **Modern Web Interfaces** — Building typed, minimal admin dashboards and web apps with `React`, `TypeScript`, and `Tailwind CSS`.
 
 ---
 
-## `currently_learning`
+## `$ cat ~/currently_exploring`
 
 ```text
-[+] Advanced Django & REST API Design
-[+] Database Architecture & Internals
-[+] Performance and Load Testing
-[+] Distributed Systems Fundamentals
-[+] Docker & Infrastructure
+[+] Service-to-Service Security, Internal PKI & mTLS Automation
+[+] Database Internals, Indexing & Query Performance
+[+] Kubernetes (k3s) & Rootless Container Workflows
+[+] Linux Systems Administration & Wayland Tooling
+[+] Performance Testing, Observability & CI/CD Pipelines
 ```
 
 ---
 
-## `cat philosophy.txt`
+## `$ cat ~/philosophy.txt`
 
 ```text
-I don't just want to use technologies.
+I don't chase frameworks — I learn how systems work.
 
-I want to understand the systems behind them.
-
-From database internals to distributed architectures,
-there's always something deeper to explore.
+From Linux internals and TLS handshakes to database engines
+and distributed architectures, understanding the foundation
+is what makes software last.
 ```
 
 ---
 
-## `ls ~/connect`
+## `$ cat ~/stack`
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/javad-hosseini](https://github.com/javad-hosseini)">   \<img src="[https://img.shields.io/badge/GitHub-javad--hosseini-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-javad--hosseini-181717?style=flat-square\&logo=github\&logoColor=white)"/> \</a>
+<img src="https://skillicons.dev/icons?i=python,ts,js,django,fastapi,react,tailwind,vite,postgres,redis&perline=10&theme=dark" />
+<br/>
+<img src="https://skillicons.dev/icons?i=linux,bash,docker,kubernetes,nginx,sqlite,git,github,vscode,pycharm&perline=10&theme=dark" />
 
-\</div>
-
----
-
-## `cat ~/stack`
-
-\<div align="center">
-
-### Languages
-
-\<img src="[https://skillicons.dev/icons?i=python,js,ts&theme=dark](https://skillicons.dev/icons?i=python,js,ts\&theme=dark)"/>
-
-### Backend & Testing
-
-\<img src="[https://skillicons.dev/icons?i=django,fastapi,pytest,selenium&theme=dark](https://skillicons.dev/icons?i=django,fastapi,pytest,selenium\&theme=dark)"/>
-
-### Databases & Data
-
-\<img src="[https://skillicons.dev/icons?i=postgres,redis,sqlite,elasticsearch&theme=dark](https://skillicons.dev/icons?i=postgres,redis,sqlite,elasticsearch\&theme=dark)"/>
-
-### Frontend
-
-\<img src="[https://skillicons.dev/icons?i=react,tailwind,vite&theme=dark](https://skillicons.dev/icons?i=react,tailwind,vite\&theme=dark)"/>
-
-### Infrastructure & Tools
-
-\<img src="[https://skillicons.dev/icons?i=linux,bash,docker,git,github,postman,vscode,pycharm&theme=dark](https://skillicons.dev/icons?i=linux,bash,docker,git,github,postman,vscode,pycharm\&theme=dark)"/>
-
-\</div>
+</div>
 
 ---
 
-## `cat ~/stats`
+## `$ cat ~/stats`
 
-\<div align="center">
+<div align="center">
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=javad-hosseini&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=javad-hosseini\&show_icons=true\&theme=transparent\&hide_border=true)"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=javad-hosseini&show_icons=true&theme=transparent&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=javad-hosseini&layout=compact&theme=transparent&hide_border=true" />
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=javad-hosseini&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=javad-hosseini\&layout=compact\&theme=transparent\&hide_border=true)"/>
+<br/>
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=javad-hosseini&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=javad-hosseini\&theme=github-compact\&hide_border=true\&area=true)"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=javad-hosseini&theme=github-compact&hide_border=true&area=true" />
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+## `$ ls ~/connect`
+
+<div align="center">
+
+<a href="https://github.com/javad-hosseini">
+  <img src="https://img.shields.io/badge/GitHub-javad--hosseini-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
 
 ```bash
 $ exit
@@ -196,4 +159,4 @@ Build with purpose.
 Keep exploring.
 ```
 
-\</div>
+</div>
